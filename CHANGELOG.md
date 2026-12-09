@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.20.4] - 2026-12-09
+
+### Changed
+- The release workflow uses the latest major versions of its GitHub Actions (checkout v7, setup-go v7, upload-artifact v7, download-artifact v8, action-gh-release v3), still pinned to commit SHAs, and runs `go mod verify` before testing.
+
 ## [1.20.3] - 2026-12-09
 
 ### Changed
@@ -291,7 +296,8 @@ First stable release. Core feature set:
 - Forward-only schema migration system
 - Custom database path via `--db`
 
-[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.3...HEAD
+[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.4...HEAD
+[1.20.4]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.3...v1.20.4
 [1.20.3]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.2...v1.20.3
 [1.20.2]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.1...v1.20.2
 [1.20.1]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.0...v1.20.1
