@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.20.3] - 2026-12-09
+
+### Changed
+- Building ait from source (`go install`) now needs Go 1.27 or later, up from 1.24.1. Release binaries were already built with the current stable Go, so they are unaffected.
+- Updated all dependencies, including the SQLite driver (modernc.org/sqlite 1.46.1 to 1.64.0).
+- The release workflow pins its GitHub Actions to commit SHAs and runs govulncheck v1.10.0.
+
+### Security
+- golang.org/x/sys 0.37.0 to 0.51.0 fixes GO-2026-5024 (CVE-2026-39824, low severity, Windows only). ait never called the affected code.
+
+## [1.20.2] - 2026-11-16
+
+### Changed
+- The release workflow runs govulncheck and won't publish if it finds vulnerabilities the code reaches. It also builds with the newest stable Go (`check-latest`) rather than whatever the runner has cached.
+
 ## [1.20.1] - 2026-11-07
 
 ### Changed
@@ -276,7 +291,9 @@ First stable release. Core feature set:
 - Forward-only schema migration system
 - Custom database path via `--db`
 
-[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.1...HEAD
+[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.3...HEAD
+[1.20.3]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.2...v1.20.3
+[1.20.2]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.1...v1.20.2
 [1.20.1]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.0...v1.20.1
 [1.20.0]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.19.2...v1.20.0
 [1.19.2]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.19.1...v1.19.2
