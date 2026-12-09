@@ -8,7 +8,7 @@ Last updated: 2026-10-10
 
 ## Stack
 
-- Go 1.24.1 minimum (`go.mod`); release binaries are built with the current stable Go
+- Go 1.27 minimum (`go.mod`); release binaries are built with the current stable Go
 - SQLite via `modernc.org/sqlite` v1.46.1
 - Public ID encoding via `github.com/sqids/sqids-go` v0.4.1
 - Single-binary CLI app; no server, no web UI

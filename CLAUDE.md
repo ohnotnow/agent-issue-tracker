@@ -1,6 +1,6 @@
 # Agent Issue Tracker (ait)
 
-Local-first CLI issue tracker for coding agents. Go 1.24, SQLite, single binary.
+Local-first CLI issue tracker for coding agents. Go 1.27, SQLite, single binary.
 
 ## Quick Reference
 
