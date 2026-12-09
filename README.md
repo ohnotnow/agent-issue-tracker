@@ -495,13 +495,13 @@ points you at the right tool. Dev builds (`Version == "dev"`) are also a no-op
 To run the test suite:
 
 ```bash
-GOCACHE=$(pwd)/.gocache go test ./...
+go test ./...
 ```
 
 To build the binary:
 
 ```bash
-GOCACHE=$(pwd)/.gocache go build -o ait ./cmd/ait
+go build -o ait ./cmd/ait
 ```
 
 ### Version Embedding

@@ -4,8 +4,8 @@ Local-first CLI issue tracker for coding agents. Go 1.27, SQLite, single binary.
 
 ## Quick Reference
 
-- **Build**: `GOCACHE=$(pwd)/.gocache go build -o ait ./cmd/ait`
-- **Test**: `GOCACHE=$(pwd)/.gocache go test ./...`
+- **Build**: `go build -o ait ./cmd/ait`
+- **Test**: `go test ./...`
 - **Run (dev)**: `go run ./cmd/ait <command>`
 
 ## Project Structure
