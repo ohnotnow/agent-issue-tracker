@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The release workflow runs govulncheck v1.11.0 and action-gh-release v3.0.6.
+- Dependabot checks Go modules and GitHub Actions weekly, and waits until a release is 7 days old before opening a PR.
+
 ## [1.20.4] - 2026-12-09
 
 ### Changed
