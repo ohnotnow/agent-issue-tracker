@@ -301,7 +301,8 @@ First stable release. Core feature set:
 - Forward-only schema migration system
 - Custom database path via `--db`
 
-[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.4...HEAD
+[Unreleased]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.5...HEAD
+[1.20.5]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.4...v1.20.5
 [1.20.4]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.3...v1.20.4
 [1.20.3]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.2...v1.20.3
 [1.20.2]: https://github.com/ohnotnow/agent-issue-tracker/compare/v1.20.1...v1.20.2
